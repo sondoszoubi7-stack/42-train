@@ -1,4 +1,6 @@
-* {
+﻿*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -36,6 +38,7 @@ body {
 pre {
   white-space: pre-wrap;
   word-wrap: break-word;
+  overflow-wrap: break-word;
   font-family: inherit;
   margin: 0;
 }
